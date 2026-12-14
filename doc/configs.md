@@ -15696,7 +15696,7 @@ Default config:
 
 ## vale_ls
 
-https://github.com/errata-ai/vale-ls
+https://github.com/vale-cli/vale-ls
 
 An implementation of the Language Server Protocol (LSP) for the Vale command-line tool.
 
